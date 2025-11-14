@@ -1,0 +1,23 @@
+<resources>
+
+    <string name="app_name">ProyectoApli</string>
+
+    <string-array name="incident_types_array">
+        <item>Robo/Asalto a Persona</item>
+        <item>Incendio</item>
+        <item>Accidente de Tránsito</item>
+        <item>Violencia Doméstica</item>
+        <item>Persona Sospechosa</item>
+        <item>Emergencia Médica</item>
+    </string-array>
+
+    <string-array name="filtros_array">
+        <item>Todos</item>
+        <item>Urgentes</item>
+        <item>No urgentes</item>
+        <item>Incendio</item>
+        <item>Violencia Doméstica</item>
+        <item>Accidente de Tránsito</item>
+    </string-array>
+
+</resources>

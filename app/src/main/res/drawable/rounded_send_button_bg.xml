@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Un poco más de borde redondeado para que parezca un círculo o un cuadrado suave -->
+    <corners android:radius="12dp" />
+    <!-- Usamos un color transparente ya que el `ImageButton` usa `app:tint` para el color -->
+    <solid android:color="#FFFFFF" />
+</shape>

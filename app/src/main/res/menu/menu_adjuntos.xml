@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_camera"
+        android:title="Tomar foto"
+        android:icon="@drawable/ic_camera" />
+
+    <item
+        android:id="@+id/action_gallery"
+        android:title="Elegir imagen"
+        android:icon="@drawable/ic_gallery" />
+
+    <item
+        android:id="@+id/action_video"
+        android:title="Grabar video"
+        android:icon="@drawable/ic_video" />
+
+    <item
+        android:id="@+id/action_location"
+        android:title="Enviar ubicación"
+        android:icon="@drawable/ic_location" />
+
+</menu>
