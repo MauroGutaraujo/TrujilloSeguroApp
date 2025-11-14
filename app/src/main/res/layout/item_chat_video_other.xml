@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <!-- Nombre del usuario -->
+    <TextView
+        android:id="@+id/txt_user_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Usuario"
+        android:textStyle="bold"
+        android:textSize="12sp"
+        android:textColor="#455A64" />
+
+    <!-- Miniatura del video -->
+    <ImageView
+        android:id="@+id/img_video_thumbnail"
+        android:layout_width="220dp"
+        android:layout_height="150dp"
+        android:scaleType="centerCrop"
+        android:background="@drawable/bg_bubble_other" />
+
+    <!-- Botón para ver el video -->
+    <TextView
+        android:id="@+id/btn_play_video"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="▶ Ver video"
+        android:textColor="#1E88E5"
+        android:textStyle="bold"
+        android:paddingTop="4dp" />
+
+    <!-- Hora -->
+    <TextView
+        android:id="@+id/txt_time_other"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="03:15 AM"
+        android:textSize="10sp"
+        android:textColor="#78909C"
+        android:layout_marginTop="2dp" />
+
+</LinearLayout>

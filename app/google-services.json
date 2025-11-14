@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "990808478745",
+    "project_id": "trujilloseguroapp",
+    "storage_bucket": "trujilloseguroapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:990808478745:android:cef07a3d0d5c3481fe4688",
+        "android_client_info": {
+          "package_name": "com.example.proyectoapli"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCA2qHDhaF-CMngYp91ScSzq76sVgjvez4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

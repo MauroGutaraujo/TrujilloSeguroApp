@@ -1,0 +1,25 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="6dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#FFCDD2"
+        android:padding="12dp"
+        android:gravity="center_vertical"
+        android:layout_margin="4dp">
+
+        <TextView
+            android:id="@+id/txt_alert_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#B71C1C"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:text="Alerta urgente" />
+
+    </LinearLayout>
+</FrameLayout>
